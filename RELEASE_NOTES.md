@@ -1,6 +1,18 @@
-# UnyCloud v0.46.1
+# UnyCloud v0.46.2
 
 UnyCloud is a maintained File Browser fork focused on security, speed, and full legacy compatibility.
+
+## Sign-in and security
+
+The saved-account menu disappeared again from Username in Chrome. Choosing
+an account from Password still filled both fields. After the input name
+changed in v0.46.2, desktop Chrome offered accounts from either field. The
+reporter confirmed on 28 December 2026 that Username suggestions returned.
+See the [regression history and verification steps](docs/troubleshooting.md#chrome-offers-saved-accounts-only-in-password).
+
+This release uses Go 1.27.5, x/net 0.64.0, x/crypto 0.60.0 and DOMPurify 3.5.2.
+
+## Earlier changes
 
 ✅Moved the project toolchain to Go 1.27.0.
 ✅Updated sensitive Go modules, including `x/crypto`, `x/net`, `x/text`, and `x/image`.
